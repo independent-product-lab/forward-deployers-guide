@@ -1,0 +1,5 @@
+asset_id,decision,approved_location_id,reason
+A-0041,create,LOC-017,Customer confirmed North Campus for this asset
+A-0042,hold,,Retired location ID
+A-0043,hold,,Missing location
+A-0044,create,LOC-031,Active ID and matching name

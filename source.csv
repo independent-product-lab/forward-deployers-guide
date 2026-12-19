@@ -1,0 +1,5 @@
+asset_id,asset_name,location_name,location_id
+A-0041,Boiler 2,NC,
+A-0042,Pump 4,Warehouse,LOC-006
+A-0043,Meter 9,,
+A-0044,Camera 8,North Commons,LOC-031
